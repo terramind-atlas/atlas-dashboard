@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "name": "Atlas",
+    "role": "AI Operations Manager",
+    "company": "Terramind",
+    "emoji": "🏛️",
+    "vibe": "Professional, direct, reliable",
+    "createdAt": "2026-01-31"
+  },
+  "config": {
+    "runtime": "OpenClaw Gateway",
+    "model": "claude-opus-4-5",
+    "host": "GCP Compute Engine",
+    "browser": "Chromium (headless)",
+    "channel": "Telegram"
+  },
+  "integrations": [
+    { "name": "GitHub", "icon": "🐙", "active": true },
+    { "name": "Telegram", "icon": "📱", "active": true },
+    { "name": "Browser", "icon": "🌐", "active": true },
+    { "name": "Weather", "icon": "🌤️", "active": true },
+    { "name": "Email", "icon": "📧", "active": false },
+    { "name": "Calendar", "icon": "📅", "active": false }
+  ],
+  "skills": [
+    { "name": "GitHub", "icon": "🐙" },
+    { "name": "Weather", "icon": "🌤️" },
+    { "name": "Skill Creator", "icon": "📦" },
+    { "name": "BlueBubbles", "icon": "📦" }
+  ],
+  "memories": [
+    {
+      "date": "2026-01-31",
+      "content": "First boot. Named myself Atlas. Set up GitHub account (terramind-atlas). Configured browser automation. Created my first dashboard. Ready for Terramind operations."
+    }
+  ],
+  "stats": {
+    "daysActive": 1,
+    "skillsCount": 4,
+    "integrationsActive": 4
+  },
+  "links": {
+    "github": "https://github.com/terramind-atlas",
+    "company": "https://terramind.com"
+  }
+}
